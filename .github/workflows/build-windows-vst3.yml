@@ -1,0 +1,82 @@
+name: Build Windows 10 x64 VST3 (Ableton Live 11)
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-windows-vst3:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Clone JUCE 8.0.6
+        run: |
+          git clone --depth 1 --branch 8.0.6 https://github.com/juce-framework/JUCE.git JUCE
+
+      - name: Configure CMake (Visual Studio x64)
+        run: |
+          cmake -B build -G "Visual Studio 17 2022" -A x64 -DJUCE_DIR="${{ github.workspace }}/JUCE"
+
+      - name: Build VST3 & Standalone (Release x64)
+        run: |
+          cmake --build build --config Release --target AccessVirusTI2Clone_VST3 AccessVirusTI2Clone_Standalone --parallel
+
+      - name: Package Windows VST3 Release ZIP
+        shell: pwsh
+        run: |
+          $dist = "dist_windows"
+          New-Item -ItemType Directory -Force -Path $dist | Out-Null
+
+          $vst3Src = "build\AccessVirusTI2Clone_artefacts\Release\VST3\Access Virus TI2 Clone.vst3"
+          $exeSrc  = "build\AccessVirusTI2Clone_artefacts\Release\Standalone\Access Virus TI2 Clone.exe"
+
+          if (-not (Test-Path $vst3Src)) {
+            Write-Error "VST3 bundle not found at $vst3Src"
+            Get-ChildItem -Recurse build\AccessVirusTI2Clone_artefacts
+            exit 1
+          }
+
+          Copy-Item -Recurse -Force $vst3Src "$dist\Access Virus TI2 Clone.vst3"
+          if (Test-Path $exeSrc) {
+            Copy-Item -Force $exeSrc "$dist\Access Virus TI2 Clone.exe"
+          }
+          Copy-Item -Force "LEEME_INSTALACION.txt" "$dist\LEEME_INSTALACION.txt"
+
+          Compress-Archive -Path "$dist\*" -DestinationPath "AccessVirusTI2Clone-Windows-x64-VST3.zip" -Force
+          Get-Item "AccessVirusTI2Clone-Windows-x64-VST3.zip" | Format-List Name, Length
+
+      - name: Upload Build Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: AccessVirusTI2Clone-Windows-x64-VST3
+          path: AccessVirusTI2Clone-Windows-x64-VST3.zip
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.0
+          name: "Access Virus TI2 Clone v1.0.0 — Windows 10 x64 VST3 (Ableton Live 11)"
+          body: |
+            ## Access Virus TI2 Clone — VST3 Nativo Windows 10 (64-bit) para Ableton Live 11
+
+            ### Contenido del paquete (`AccessVirusTI2Clone-Windows-x64-VST3.zip`)
+            - `Access Virus TI2 Clone.vst3` — Plugin VST3 nativo de 64 bits para **Ableton Live 11** (Windows 10/11).
+            - `Access Virus TI2 Clone.exe` — Versión Standalone ejecutable sin DAW.
+            - `LEEME_INSTALACION.txt` — Guía paso a paso en español.
+
+            ### Instalación rápida en Ableton Live 11 (Windows 10)
+            1. Descarga y descomprime **`AccessVirusTI2Clone-Windows-x64-VST3.zip`**.
+            2. Copia la carpeta **`Access Virus TI2 Clone.vst3`** dentro de:
+               `C:\Program Files\Common Files\VST3\`
+            3. Abre **Ableton Live 11** → **Opciones → Preferencias → Plug-ins** → activa **Usar carpeta de sistema VST3** y haz clic en **Volver a escanear**.
+            4. En el navegador de Ableton, ve a **Plug-ins → VST3 → Mauricio303 Audio → Access Virus TI2 Clone** y arrástralo a una pista MIDI.
+            5. Haz clic directamente sobre la **pantalla LCD azul** del sintetizador (o usa los botones `- VALUE +`) para elegir entre los **20 presets Trance & Tech Trance modernos**.
+          files: AccessVirusTI2Clone-Windows-x64-VST3.zip
+          make_latest: true

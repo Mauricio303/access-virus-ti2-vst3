@@ -1,0 +1,38 @@
+====================================================================
+  ACCESS VIRUS TI2 CLONE — VST3 NATIVO WINDOWS 10 / ABLETON LIVE 11
+  Modern Trance & Tech Trance Synthesizer (20 Presets RAM-A)
+====================================================================
+
+INSTALACION EN ABLETON LIVE 11 (WINDOWS 10 / 11 - 64 BITS):
+--------------------------------------------------------------------
+1. Descomprime este archivo ZIP.
+2. Copia la carpeta completa:
+       Access Virus TI2 Clone.vst3
+   dentro de la carpeta de plugins VST3 de Windows:
+       C:\Program Files\Common Files\VST3\
+   (Si Windows te pide permisos de Administrador, acepta).
+3. Abre Ableton Live 11.
+4. Ve a: Opciones -> Preferencias -> Plug-ins:
+   - Asegurate de que "Usar carpeta de sistema de Plug-ins VST3" este en ON.
+   - Haz clic en "Volver a escanear".
+5. En el navegador izquierdo de Ableton Live 11:
+   Plug-ins -> VST3 -> Mauricio303 Audio -> Access Virus TI2 Clone
+   Arrastralo a cualquier pista MIDI.
+
+COMO USARLO:
+--------------------------------------------------------------------
+- PRESETS (20 sonidos Trance & Tech Trance):
+  * Haz clic directamente sobre la pantalla LCD azul (VIRUS | TI) para abrir
+    el menu desplegable con todos los presets (HardwearBC, HyperSaw Anthem,
+    Tech Acid 303, Rolling Sub 140, Euphoric Pluck, Rave Hoover TI,
+    Kearnage Screech, Psy-Tech FM Zap, ASOT Anthem Saw y mas).
+  * O usa los botones "- VALUE +" o la perilla "VALUE 3".
+- AUTOMATIZACION EN ABLETON LIVE 11:
+  * Todas las perillas (Cutoff, Resonance, Detune, FM Amount, Envelopes,
+    Delay, Reverb, Distortion, Chorus, Phaser) son automatizables en Ableton.
+- TEMPO SYNC:
+  * El Arpeggiator y el Delay Ping-Pong se sincronizan automaticamente al
+    BPM de tu proyecto en Ableton Live 11 (el LED rojo BPM parpadea al tempo).
+- VERSION STANDALONE:
+  * Tambien se incluye "Access Virus TI2 Clone.exe" por si quieres tocarlo
+    directamente en Windows sin abrir Ableton.

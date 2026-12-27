@@ -1,0 +1,5 @@
+build/
+JUCE/
+dist_windows/
+*.zip
+.DS_Store
