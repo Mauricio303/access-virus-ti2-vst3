@@ -1,6 +1,6 @@
 ====================================================================
-  ACCESS VIRUS TI2 CLONE — VST3 NATIVO WINDOWS 10 / ABLETON LIVE 11
-  Modern Trance & Tech Trance Synthesizer (20 Presets RAM-A)
+  ACCESS VIRUS TI2 CLONE v1.1.0 — VST3 NATIVO WINDOWS 10 / ABLETON LIVE 11
+  Modern Tech Trance & Uplifting Trance Synthesizer (51 Presets RAM-A)
 ====================================================================
 
 INSTALACION EN ABLETON LIVE 11 (WINDOWS 10 / 11 - 64 BITS):
@@ -10,7 +10,7 @@ INSTALACION EN ABLETON LIVE 11 (WINDOWS 10 / 11 - 64 BITS):
        Access Virus TI2 Clone.vst3
    dentro de la carpeta de plugins VST3 de Windows:
        C:\Program Files\Common Files\VST3\
-   (Si Windows te pide permisos de Administrador, acepta).
+   (Si Windows te pide permisos de Administrador o reemplazar, acepta).
 3. Abre Ableton Live 11.
 4. Ve a: Opciones -> Preferencias -> Plug-ins:
    - Asegurate de que "Usar carpeta de sistema de Plug-ins VST3" este en ON.
@@ -21,12 +21,18 @@ INSTALACION EN ABLETON LIVE 11 (WINDOWS 10 / 11 - 64 BITS):
 
 COMO USARLO:
 --------------------------------------------------------------------
-- PRESETS (20 sonidos Trance & Tech Trance):
+- PRESETS (51 sonidos Tech Trance & Uplifting Trance modernos):
   * Haz clic directamente sobre la pantalla LCD azul (VIRUS | TI) para abrir
-    el menu desplegable con todos los presets (HardwearBC, HyperSaw Anthem,
-    Tech Acid 303, Rolling Sub 140, Euphoric Pluck, Rave Hoover TI,
-    Kearnage Screech, Psy-Tech FM Zap, ASOT Anthem Saw y mas).
-  * O usa los botones "- VALUE +" o la perilla "VALUE 3".
+    el menu organizado por categorias:
+    - Tech Trance & Acid (Maddix Techno Saw, Atkinson Acid 142, Indecent Screech,
+      HardTech Stab, Bunker Acid Arp, Distorted Hoover, CyberPsy Lead 140, etc.)
+    - Uplifting Trance Leads & Plucks (Aly & Fila Saw, Ben Gold Supersaw,
+      FSOE Euphoric Plk, Luminosity Lead, Pure Trance Stack, ASOT Anthem Saw...)
+    - Trance & Tech Basslines (Kearney Sub Drive, Coldharbour Bass, Rolling Sub 140,
+      Offbeat Tech Bass, Acid Reese Break, Mid-Bass Saw 138...)
+    - Arpeggiators, Gates & Pads (HardwearBC, Angelica Strings, Skyline Choir Pad,
+      Euphoria Arp 138, Gated Anthem Pad, Celestial BellArp, Nocturnal TechPad...)
+  * Tambien puedes recorrerlos con "- VALUE +" o la perilla "VALUE 3".
 - AUTOMATIZACION EN ABLETON LIVE 11:
   * Todas las perillas (Cutoff, Resonance, Detune, FM Amount, Envelopes,
     Delay, Reverb, Distortion, Chorus, Phaser) son automatizables en Ableton.

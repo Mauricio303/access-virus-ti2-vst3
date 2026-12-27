@@ -1075,13 +1075,45 @@ void VirusTI2AudioProcessorEditor::showLcdTemp(const juce::String& label, float 
 void VirusTI2AudioProcessorEditor::openPresetMenu()
 {
     juce::PopupMenu menu;
+    juce::PopupMenu techMenu, upliftingMenu, bassMenu, arpPadMenu;
+
     const auto& presets = getVirusPresets();
     const int cur = proc.getCurrentProgram();
+
     for (int i = 0; i < static_cast<int>(presets.size()); ++i)
     {
         const auto& pr = presets[static_cast<size_t>(i)];
-        menu.addItem(i + 1, juce::String(pr.bank) + "  " + pr.name + "  [" + pr.category + "]", true, i == cur);
+        const juce::String cat(pr.category);
+        const juce::String label = juce::String(pr.bank) + "  " + pr.name + "  [" + cat + "]";
+
+        if (i == 0)
+        {
+            menu.addItem(i + 1, label, true, i == cur);
+            menu.addSeparator();
+        }
+        else if (cat.containsIgnoreCase("Bass"))
+        {
+            bassMenu.addItem(i + 1, label, true, i == cur);
+        }
+        else if (cat.containsIgnoreCase("Tech") || cat.containsIgnoreCase("Psy") || cat.containsIgnoreCase("Stab"))
+        {
+            techMenu.addItem(i + 1, label, true, i == cur);
+        }
+        else if (cat.containsIgnoreCase("Arp") || cat.containsIgnoreCase("Pad"))
+        {
+            arpPadMenu.addItem(i + 1, label, true, i == cur);
+        }
+        else
+        {
+            upliftingMenu.addItem(i + 1, label, true, i == cur);
+        }
     }
+
+    menu.addSubMenu("Tech Trance & Acid (" + juce::String(techMenu.getNumItems()) + ")", techMenu);
+    menu.addSubMenu("Uplifting Trance Leads & Plucks (" + juce::String(upliftingMenu.getNumItems()) + ")", upliftingMenu);
+    menu.addSubMenu("Trance & Tech Basslines (" + juce::String(bassMenu.getNumItems()) + ")", bassMenu);
+    menu.addSubMenu("Arpeggiators, Gates & Pads (" + juce::String(arpPadMenu.getNumItems()) + ")", arpPadMenu);
+
     menu.showMenuAsync(juce::PopupMenu::Options().withTargetComponent(canvas.get()),
         [this](int chosen)
         {

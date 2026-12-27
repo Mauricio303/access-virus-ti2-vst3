@@ -362,7 +362,7 @@ inline const std::vector<VirusPresetData>& getVirusPresets()
           false, 1 },
 
         // 20: ASOT Anthem Supersaw
-        { "RAM-A 20", "ASOT Anthem Saw", "Trance Lead", "Supersaw", "Warmth", "Epic",
+        { "RAM-A 20", "ASOT Anthem Saw", "Uplifting Lead", "Supersaw", "Warmth", "Epic",
           0.86f, 0, 0.05f, 0.20f, 0, 0.86f, true, false, false, 0.03f, 0.05f,
           0.50f, 0.40f, 0.88f, 0.20f,
           0.88f, 0.18f, 0.38f, 0.22f, 0.82f, 0, true, true,
@@ -370,6 +370,340 @@ inline const std::vector<VirusPresetData>& getVirusPresets()
           0.34f, 0, 1, 4,
           true, 0.48f, 0.50f, 0.54f, true, 0.62f, 0.82f, 0.30f, 0.50f, 0.54f, 0.78f,
           true, 0.24f, 0.32f, true, 0.68f, 0.62f, false, 0.0f, 0.20f,
+          false, 0 },
+
+        // ================= 15 NEW MODERN TECH TRANCE PRESETS (RAM-A 21..35) =================
+
+        // 21: Maddix Techno-Trance Warehouse Saw
+        { "RAM-A 21", "Maddix Techno Saw", "Tech Trance", "RaveSaw", "Bite", "Club",
+          0.86f, 0, 0.10f, 0.35f, 0, 0.74f, true, true, false, 0.22f, 0.18f,
+          0.52f, 0.58f, 0.90f, 0.12f,
+          0.68f, 0.48f, 0.72f, 0.24f, 0.66f, 4, true, true,
+          0.004f, 0.26f, 0.34f, 0.22f, 0.004f, 0.28f, 0.76f, 0.20f,
+          0.46f, 2, 1, 0,
+          true, 0.44f, 0.50f, 0.48f, true, 0.44f, 0.68f, 0.44f, 0.58f, 0.68f, 0.74f,
+          true, 0.66f, 0.74f, true, 0.48f, 0.50f, false, 0.0f, 0.20f,
+          false, 1 },
+
+        // 22: Atkinson Screaming Acid 142
+        { "RAM-A 22", "Atkinson Acid 142", "Tech Acid", "Acid303", "Scream", "Drive",
+          0.85f, 1, 0.22f, 0.60f, 0, 0.18f, false, true, false, 0.20f, 0.40f,
+          0.38f, 0.46f, 0.90f, 0.05f,
+          0.28f, 0.88f, 0.92f, 0.14f, 0.56f, 4, true, false,
+          0.003f, 0.22f, 0.10f, 0.16f, 0.003f, 0.28f, 0.66f, 0.14f,
+          0.58f, 2, 3, 0,
+          true, 0.42f, 0.50f, 0.52f, true, 0.28f, 0.52f, 0.50f, 0.60f, 0.74f, 0.68f,
+          true, 0.84f, 0.90f, false, 0.0f, 0.20f, true, 0.28f, 0.48f,
+          false, 1 },
+
+        // 23: Kearney Rolling Sub Drive
+        { "RAM-A 23", "Kearney Sub Drive", "Tech Bass", "Sub140", "Drive", "Tight",
+          0.88f, 1, 0.08f, 0.22f, -12, 0.16f, false, true, false, 0.10f, 0.03f,
+          0.42f, 0.90f, 0.92f, 0.04f,
+          0.22f, 0.36f, 0.80f, 0.0f, 0.48f, 4, true, false,
+          0.002f, 0.14f, 0.05f, 0.07f, 0.002f, 0.17f, 0.56f, 0.06f,
+          0.30f, 0, 2, 0,
+          false, 0.0f, 0.35f, 0.20f, false, 0.0f, 0.20f, 0.72f, 0.80f, 0.52f, 0.58f,
+          true, 0.48f, 0.56f, false, 0.0f, 0.15f, false, 0.0f, 0.15f,
+          true, 2 },
+
+        // 24: HardTech Warehouse Rave Stab
+        { "RAM-A 24", "HardTech Stab", "Tech Stab", "5thStab", "Dirt", "Room",
+          0.86f, 0, 0.32f, 0.48f, 7, 0.56f, true, false, false, 0.28f, 0.04f,
+          0.56f, 0.42f, 0.90f, 0.18f,
+          0.34f, 0.56f, 0.88f, 0.30f, 0.64f, 4, true, true,
+          0.002f, 0.18f, 0.08f, 0.18f, 0.002f, 0.22f, 0.10f, 0.22f,
+          0.40f, 0, 1, 0,
+          true, 0.42f, 0.50f, 0.48f, true, 0.46f, 0.64f, 0.48f, 0.58f, 0.70f, 0.72f,
+          true, 0.68f, 0.74f, true, 0.46f, 0.46f, false, 0.0f, 0.20f,
+          false, 1 },
+
+        // 25: Indecent Noise FM Screech
+        { "RAM-A 25", "Indecent Screech", "Tech Trance", "SyncFM", "Scream", "Laser",
+          0.83f, 1, 0.42f, 0.74f, 12, 0.62f, true, true, true, 0.82f, 0.42f,
+          0.64f, 0.22f, 0.88f, 0.20f,
+          0.62f, 0.76f, 0.82f, 0.44f, 0.76f, 2, true, true,
+          0.005f, 0.30f, 0.36f, 0.24f, 0.004f, 0.32f, 0.76f, 0.20f,
+          0.76f, 2, 1, 3,
+          true, 0.50f, 0.50f, 0.56f, true, 0.50f, 0.74f, 0.36f, 0.36f, 0.74f, 0.78f,
+          true, 0.86f, 0.92f, true, 0.36f, 0.44f, true, 0.52f, 0.64f,
+          false, 1 },
+
+        // 26: CyberPsy Metallic FM Lead
+        { "RAM-A 26", "CyberPsy Lead 140", "Psy-Tech", "PsyFM", "S&H", "PingPng",
+          0.84f, 1, 0.50f, 0.34f, 7, 0.38f, false, true, true, 0.90f, 0.16f,
+          0.60f, 0.30f, 0.86f, 0.12f,
+          0.44f, 0.80f, 0.88f, 0.24f, 0.68f, 2, true, true,
+          0.002f, 0.19f, 0.12f, 0.16f, 0.002f, 0.22f, 0.44f, 0.16f,
+          0.86f, 4, 1, 0,
+          true, 0.54f, 0.36f, 0.64f, true, 0.34f, 0.54f, 0.40f, 0.44f, 0.72f, 0.74f,
+          true, 0.68f, 0.76f, false, 0.0f, 0.20f, true, 0.58f, 0.68f,
+          true, 1 },
+
+        // 27: Bunker 16th Acid Arp
+        { "RAM-A 27", "Bunker Acid Arp", "Tech Acid", "Arp16", "Reso", "Tube",
+          0.85f, 1, 0.16f, 0.64f, 0, 0.24f, false, true, false, 0.22f, 0.20f,
+          0.44f, 0.56f, 0.88f, 0.06f,
+          0.26f, 0.86f, 0.90f, 0.16f, 0.56f, 4, true, false,
+          0.002f, 0.16f, 0.08f, 0.13f, 0.002f, 0.20f, 0.52f, 0.11f,
+          0.54f, 1, 3, 0,
+          true, 0.46f, 0.50f, 0.56f, true, 0.30f, 0.52f, 0.50f, 0.64f, 0.72f, 0.68f,
+          true, 0.80f, 0.86f, false, 0.0f, 0.20f, true, 0.30f, 0.46f,
+          true, 1 },
+
+        // 28: Distorted Hoover X (Dark Peak-Time)
+        { "RAM-A 28", "Distorted Hoover", "Tech Trance", "Hoover", "Glide", "Crush",
+          0.84f, 0, 0.72f, 0.70f, -12, 0.94f, true, true, true, 0.38f, 0.52f,
+          0.56f, 0.68f, 0.90f, 0.14f,
+          0.74f, 0.48f, 0.58f, 0.38f, 0.60f, 4, true, true,
+          0.018f, 0.44f, 0.64f, 0.30f, 0.006f, 0.38f, 0.86f, 0.26f,
+          0.68f, 1, 2, 0,
+          true, 0.38f, 0.50f, 0.44f, true, 0.46f, 0.68f, 0.46f, 0.64f, 0.68f, 0.66f,
+          true, 0.74f, 0.82f, true, 0.72f, 0.74f, false, 0.0f, 0.30f,
+          false, 1 },
+
+        // 29: Warehouse Alarm Siren Synth
+        { "RAM-A 29", "Warehouse Alarm", "Tech Trance", "Siren", "Phaser", "Sync",
+          0.82f, 1, 0.46f, 0.62f, 19, 0.54f, true, true, true, 0.78f, 0.64f,
+          0.62f, 0.18f, 0.86f, 0.22f,
+          0.60f, 0.72f, 0.68f, 0.46f, 0.72f, 2, true, true,
+          0.08f, 0.52f, 0.58f, 0.40f, 0.02f, 0.46f, 0.84f, 0.38f,
+          0.74f, 0, 0, 3,
+          true, 0.56f, 0.50f, 0.64f, true, 0.62f, 0.80f, 0.36f, 0.36f, 0.72f, 0.76f,
+          true, 0.76f, 0.84f, true, 0.42f, 0.54f, true, 0.68f, 0.76f,
+          false, 1 },
+
+        // 30: Offbeat Hard/Tech Bass
+        { "RAM-A 30", "Offbeat Tech Bass", "Tech Bass", "Reverse", "Sub", "Punch",
+          0.88f, 0, 0.12f, 0.28f, -12, 0.34f, true, true, false, 0.12f, 0.04f,
+          0.46f, 0.88f, 0.92f, 0.06f,
+          0.32f, 0.42f, 0.74f, 0.12f, 0.52f, 4, true, false,
+          0.038f, 0.20f, 0.18f, 0.10f, 0.028f, 0.22f, 0.72f, 0.08f,
+          0.34f, 0, 2, 0,
+          false, 0.0f, 0.35f, 0.20f, false, 0.0f, 0.20f, 0.70f, 0.82f, 0.58f, 0.62f,
+          true, 0.54f, 0.62f, false, 0.0f, 0.15f, false, 0.0f, 0.15f,
+          false, 2 },
+
+        // 31: Dark Acid Tech Pluck
+        { "RAM-A 31", "Dark Acid Pluck", "Tech Pluck", "Snap", "Acid", "Echo",
+          0.85f, 0, 0.24f, 0.50f, 0, 0.52f, true, false, false, 0.24f, 0.03f,
+          0.52f, 0.30f, 0.86f, 0.18f,
+          0.22f, 0.64f, 0.88f, 0.26f, 0.64f, 4, true, true,
+          0.002f, 0.17f, 0.04f, 0.20f, 0.002f, 0.24f, 0.06f, 0.26f,
+          0.44f, 1, 3, 0,
+          true, 0.52f, 0.50f, 0.56f, true, 0.44f, 0.68f, 0.42f, 0.50f, 0.66f, 0.72f,
+          true, 0.58f, 0.66f, true, 0.38f, 0.42f, true, 0.24f, 0.42f,
+          false, 1 },
+
+        // 32: Rave Chord 16th Gate
+        { "RAM-A 32", "Rave Chord Gate", "Tech Arp", "Gate16", "Overdrv", "Wide",
+          0.85f, 0, 0.14f, 0.42f, 7, 0.80f, true, false, false, 0.16f, 0.02f,
+          0.54f, 0.34f, 0.88f, 0.16f,
+          0.66f, 0.42f, 0.60f, 0.28f, 0.72f, 4, true, true,
+          0.003f, 0.15f, 0.26f, 0.18f, 0.003f, 0.17f, 0.62f, 0.16f,
+          0.62f, 3, 4, 4,
+          true, 0.46f, 0.50f, 0.50f, true, 0.52f, 0.72f, 0.38f, 0.48f, 0.64f, 0.74f,
+          true, 0.54f, 0.62f, true, 0.62f, 0.58f, false, 0.0f, 0.20f,
+          true, 3 },
+
+        // 33: Acid Reese Breakdown Bass
+        { "RAM-A 33", "Acid Reese Break", "Tech Bass", "Reese", "Swell", "Phaser",
+          0.85f, 0, 0.18f, 0.58f, -12, 0.88f, true, true, false, 0.20f, 0.38f,
+          0.54f, 0.76f, 0.88f, 0.08f,
+          0.38f, 0.58f, 0.46f, 0.28f, 0.54f, 4, true, true,
+          0.18f, 0.58f, 0.56f, 0.46f, 0.08f, 0.52f, 0.90f, 0.42f,
+          0.26f, 0, 2, 0,
+          false, 0.14f, 0.50f, 0.32f, true, 0.30f, 0.62f, 0.54f, 0.76f, 0.64f, 0.54f,
+          true, 0.66f, 0.72f, true, 0.50f, 0.52f, true, 0.64f, 0.70f,
+          false, 2 },
+
+        // 34: Laser Zap Peak-Time Lead
+        { "RAM-A 34", "Laser Zap Lead", "Tech Trance", "ZapFM", "Cut", "Delay",
+          0.84f, 1, 0.40f, 0.54f, 12, 0.46f, true, true, true, 0.66f, 0.24f,
+          0.58f, 0.32f, 0.88f, 0.16f,
+          0.50f, 0.74f, 0.90f, 0.32f, 0.72f, 4, true, true,
+          0.002f, 0.20f, 0.18f, 0.20f, 0.002f, 0.26f, 0.64f, 0.18f,
+          0.70f, 2, 0, 0,
+          true, 0.50f, 0.50f, 0.56f, true, 0.42f, 0.66f, 0.40f, 0.44f, 0.72f, 0.76f,
+          true, 0.74f, 0.80f, true, 0.34f, 0.38f, true, 0.42f, 0.54f,
+          false, 1 },
+
+        // 35: Nocturnal Tech Tension Pad
+        { "RAM-A 35", "Nocturnal TechPad", "Tech Pad", "DarkBP", "Motion", "Abyss",
+          0.82f, 0, 0.44f, 0.64f, 0, 0.78f, true, false, false, 0.18f, 0.16f,
+          0.54f, 0.34f, 0.80f, 0.24f,
+          0.36f, 0.62f, 0.42f, 0.46f, 0.58f, 2, true, true,
+          0.66f, 0.76f, 0.66f, 0.82f, 0.58f, 0.70f, 0.90f, 0.84f,
+          0.16f, 0, 2, 0,
+          true, 0.48f, 0.62f, 0.58f, true, 0.80f, 0.92f, 0.36f, 0.52f, 0.58f, 0.62f,
+          true, 0.36f, 0.44f, true, 0.72f, 0.66f, true, 0.62f, 0.68f,
+          false, 0 },
+
+        // ================= 15 NEW MODERN UPLIFTING TRANCE PRESETS (RAM-A 36..50) =================
+
+        // 36: Aly & Fila Shimmering HyperSaw
+        { "RAM-A 36", "Aly & Fila Saw", "Uplifting Lead", "Hyper7", "AirTop", "Cathedr",
+          0.86f, 0, 0.04f, 0.22f, 0, 0.88f, true, false, false, 0.03f, 0.05f,
+          0.50f, 0.34f, 0.88f, 0.22f,
+          0.90f, 0.16f, 0.36f, 0.24f, 0.84f, 0, true, true,
+          0.008f, 0.46f, 0.66f, 0.46f, 0.008f, 0.42f, 0.90f, 0.50f,
+          0.32f, 0, 1, 4,
+          true, 0.50f, 0.50f, 0.56f, true, 0.68f, 0.86f, 0.26f, 0.46f, 0.56f, 0.82f,
+          true, 0.20f, 0.28f, true, 0.72f, 0.64f, false, 0.0f, 0.20f,
+          false, 0 },
+
+        // 37: FSOE Euphoric Supersaw Pluck
+        { "RAM-A 37", "FSOE Euphoric Plk", "Uplifting Pluck", "AirSnap", "Detune", "Hall",
+          0.84f, 0, 0.08f, 0.30f, 0, 0.72f, true, false, false, 0.04f, 0.02f,
+          0.52f, 0.18f, 0.84f, 0.26f,
+          0.24f, 0.26f, 0.84f, 0.26f, 0.72f, 0, true, true,
+          0.002f, 0.20f, 0.04f, 0.28f, 0.002f, 0.26f, 0.04f, 0.36f,
+          0.36f, 0, 1, 4,
+          true, 0.58f, 0.50f, 0.62f, true, 0.66f, 0.82f, 0.28f, 0.40f, 0.54f, 0.78f,
+          false, 0.10f, 0.18f, true, 0.58f, 0.52f, false, 0.0f, 0.20f,
+          false, 0 },
+
+        // 38: Coldharbour Rolling Bass 138
+        { "RAM-A 38", "Coldharbour Bass", "Trance Bass", "WarmSub", "Roll16", "Clean",
+          0.88f, 1, 0.05f, 0.16f, -12, 0.10f, false, true, false, 0.04f, 0.03f,
+          0.38f, 0.88f, 0.90f, 0.03f,
+          0.26f, 0.24f, 0.72f, 0.0f, 0.50f, 0, true, false,
+          0.002f, 0.16f, 0.08f, 0.09f, 0.002f, 0.19f, 0.60f, 0.08f,
+          0.22f, 0, 2, 0,
+          false, 0.0f, 0.35f, 0.20f, false, 0.0f, 0.20f, 0.70f, 0.78f, 0.46f, 0.56f,
+          true, 0.26f, 0.32f, false, 0.0f, 0.15f, false, 0.0f, 0.15f,
+          true, 2 },
+
+        // 39: Angelica Emotional Uplifting Strings
+        { "RAM-A 39", "Angelica Strings", "Uplifting Pad", "Strings", "Chorus", "Heaven",
+          0.82f, 0, 0.16f, 0.44f, 0, 0.76f, true, false, false, 0.02f, 0.10f,
+          0.50f, 0.26f, 0.78f, 0.14f,
+          0.54f, 0.20f, 0.38f, 0.30f, 0.68f, 0, true, true,
+          0.52f, 0.66f, 0.70f, 0.78f, 0.46f, 0.60f, 0.90f, 0.80f,
+          0.18f, 0, 2, 4,
+          true, 0.42f, 0.62f, 0.50f, true, 0.80f, 0.92f, 0.24f, 0.42f, 0.52f, 0.74f,
+          false, 0.0f, 0.10f, true, 0.82f, 0.72f, false, 0.0f, 0.20f,
+          false, 0 },
+
+        // 40: Euphoria 138 Octave Arp
+        { "RAM-A 40", "Euphoria Arp 138", "Uplifting Arp", "OctArp", "Sparkle", "PingPng",
+          0.84f, 0, 0.18f, 0.42f, 12, 0.64f, true, false, false, 0.06f, 0.02f,
+          0.52f, 0.12f, 0.84f, 0.22f,
+          0.34f, 0.34f, 0.80f, 0.28f, 0.74f, 0, true, true,
+          0.002f, 0.20f, 0.08f, 0.28f, 0.002f, 0.24f, 0.14f, 0.36f,
+          0.40f, 1, 2, 4,
+          true, 0.64f, 0.50f, 0.66f, true, 0.68f, 0.84f, 0.26f, 0.38f, 0.54f, 0.80f,
+          false, 0.08f, 0.16f, true, 0.60f, 0.54f, false, 0.0f, 0.20f,
+          true, 0 },
+
+        // 41: Ben Gold Festival Supersaw
+        { "RAM-A 41", "Ben Gold Supersaw", "Uplifting Lead", "FestSaw", "Punch", "Wide",
+          0.86f, 0, 0.08f, 0.28f, 0, 0.80f, true, false, false, 0.06f, 0.06f,
+          0.52f, 0.44f, 0.88f, 0.18f,
+          0.84f, 0.24f, 0.48f, 0.24f, 0.80f, 0, true, true,
+          0.006f, 0.42f, 0.62f, 0.40f, 0.006f, 0.38f, 0.88f, 0.44f,
+          0.34f, 0, 1, 4,
+          true, 0.48f, 0.50f, 0.52f, true, 0.60f, 0.80f, 0.32f, 0.52f, 0.58f, 0.76f,
+          true, 0.30f, 0.38f, true, 0.64f, 0.58f, false, 0.0f, 0.20f,
+          false, 0 },
+
+        // 42: Sublime Piano-Bell Trance Pluck
+        { "RAM-A 42", "Sublime Piano Plk", "Uplifting Pluck", "Bright", "FM Bell", "Shimmer",
+          0.84f, 1, 0.68f, 0.38f, 12, 0.36f, true, false, false, 0.42f, 0.02f,
+          0.54f, 0.14f, 0.82f, 0.16f,
+          0.42f, 0.26f, 0.76f, 0.30f, 0.76f, 0, true, true,
+          0.002f, 0.28f, 0.08f, 0.44f, 0.002f, 0.34f, 0.06f, 0.52f,
+          0.28f, 0, 1, 4,
+          true, 0.56f, 0.50f, 0.58f, true, 0.70f, 0.86f, 0.24f, 0.38f, 0.54f, 0.80f,
+          false, 0.0f, 0.12f, true, 0.56f, 0.48f, false, 0.0f, 0.20f,
+          false, 0 },
+
+        // 43: Skyline Formant Choir Pad
+        { "RAM-A 43", "Skyline Choir Pad", "Uplifting Pad", "Choir", "Ether", "Cathedr",
+          0.82f, 0, 0.52f, 0.60f, 0, 0.70f, true, false, false, 0.06f, 0.12f,
+          0.52f, 0.20f, 0.78f, 0.26f,
+          0.50f, 0.52f, 0.32f, 0.50f, 0.70f, 2, true, true,
+          0.60f, 0.72f, 0.70f, 0.82f, 0.54f, 0.68f, 0.90f, 0.84f,
+          0.18f, 0, 2, 1,
+          true, 0.46f, 0.62f, 0.54f, true, 0.84f, 0.94f, 0.24f, 0.38f, 0.62f, 0.74f,
+          false, 0.0f, 0.10f, true, 0.82f, 0.74f, true, 0.30f, 0.38f,
+          false, 0 },
+
+        // 44: Gated Anthem Trance Pad
+        { "RAM-A 44", "Gated Anthem Pad", "Uplifting Arp", "Gate16", "Lush", "Hall",
+          0.84f, 0, 0.08f, 0.34f, 0, 0.84f, true, false, false, 0.04f, 0.02f,
+          0.50f, 0.26f, 0.86f, 0.20f,
+          0.76f, 0.26f, 0.50f, 0.26f, 0.78f, 0, true, true,
+          0.004f, 0.16f, 0.32f, 0.22f, 0.004f, 0.18f, 0.66f, 0.20f,
+          0.58f, 3, 4, 4,
+          true, 0.50f, 0.50f, 0.56f, true, 0.66f, 0.82f, 0.28f, 0.42f, 0.56f, 0.78f,
+          true, 0.18f, 0.24f, true, 0.70f, 0.62f, false, 0.0f, 0.20f,
+          true, 3 },
+
+        // 45: Sunburst Melodic Uplifting Acid
+        { "RAM-A 45", "Sunburst Acid Top", "Uplifting Acid", "Clean303", "Reso", "PingPng",
+          0.84f, 1, 0.24f, 0.50f, 12, 0.16f, false, true, false, 0.10f, 0.28f,
+          0.40f, 0.22f, 0.84f, 0.06f,
+          0.38f, 0.76f, 0.84f, 0.20f, 0.66f, 0, true, false,
+          0.003f, 0.22f, 0.14f, 0.18f, 0.003f, 0.26f, 0.64f, 0.16f,
+          0.48f, 1, 3, 0,
+          true, 0.52f, 0.50f, 0.58f, true, 0.48f, 0.72f, 0.36f, 0.38f, 0.64f, 0.74f,
+          true, 0.44f, 0.52f, true, 0.28f, 0.36f, false, 0.0f, 0.20f,
+          true, 1 },
+
+        // 46: Luminosity Soaring Mono Lead
+        { "RAM-A 46", "Luminosity Lead", "Uplifting Lead", "Legato", "Glide", "Stadium",
+          0.85f, 0, 0.10f, 0.30f, 0, 0.74f, true, true, false, 0.06f, 0.30f,
+          0.50f, 0.38f, 0.88f, 0.16f,
+          0.80f, 0.26f, 0.46f, 0.24f, 0.78f, 0, true, true,
+          0.010f, 0.42f, 0.64f, 0.42f, 0.008f, 0.40f, 0.88f, 0.44f,
+          0.40f, 0, 0, 4,
+          true, 0.52f, 0.50f, 0.56f, true, 0.64f, 0.84f, 0.28f, 0.48f, 0.58f, 0.78f,
+          true, 0.28f, 0.36f, true, 0.62f, 0.56f, false, 0.0f, 0.20f,
+          false, 0 },
+
+        // 47: Gritty Stereo Mid-Bass Saw 138
+        { "RAM-A 47", "Mid-Bass Saw 138", "Trance Bass", "MidLayer", "Wide", "Drive",
+          0.86f, 0, 0.10f, 0.26f, -12, 0.62f, true, true, false, 0.10f, 0.04f,
+          0.52f, 0.36f, 0.88f, 0.08f,
+          0.36f, 0.34f, 0.78f, 0.20f, 0.58f, 0, true, true,
+          0.002f, 0.16f, 0.10f, 0.10f, 0.002f, 0.20f, 0.62f, 0.09f,
+          0.28f, 0, 2, 0,
+          false, 0.0f, 0.35f, 0.20f, false, 0.06f, 0.24f, 0.68f, 0.34f, 0.68f, 0.68f,
+          true, 0.48f, 0.54f, true, 0.46f, 0.46f, false, 0.0f, 0.15f,
+          true, 2 },
+
+        // 48: Celestial FM Glass Bell Arp
+        { "RAM-A 48", "Celestial BellArp", "Uplifting Arp", "FMGlass", "Dream", "Echo",
+          0.82f, 1, 0.84f, 0.32f, 19, 0.32f, false, false, false, 0.62f, 0.02f,
+          0.54f, 0.06f, 0.80f, 0.14f,
+          0.54f, 0.28f, 0.66f, 0.34f, 0.80f, 1, true, true,
+          0.002f, 0.34f, 0.12f, 0.56f, 0.002f, 0.40f, 0.08f, 0.66f,
+          0.28f, 0, 1, 4,
+          true, 0.62f, 0.50f, 0.64f, true, 0.76f, 0.90f, 0.20f, 0.30f, 0.52f, 0.84f,
+          false, 0.0f, 0.10f, true, 0.58f, 0.48f, false, 0.0f, 0.20f,
+          true, 0 },
+
+        // 49: Horizon Warm Analog Pad
+        { "RAM-A 49", "Horizon Warm Pad", "Uplifting Pad", "Analog", "Warmth", "Lush",
+          0.82f, 0, 0.26f, 0.50f, 0, 0.68f, true, false, false, 0.02f, 0.12f,
+          0.50f, 0.36f, 0.78f, 0.08f,
+          0.40f, 0.24f, 0.36f, 0.26f, 0.56f, 0, true, true,
+          0.58f, 0.70f, 0.68f, 0.80f, 0.52f, 0.66f, 0.90f, 0.82f,
+          0.16f, 0, 2, 0,
+          true, 0.40f, 0.62f, 0.48f, true, 0.78f, 0.90f, 0.32f, 0.56f, 0.50f, 0.62f,
+          false, 0.0f, 0.10f, true, 0.80f, 0.70f, true, 0.26f, 0.34f,
+          false, 0 },
+
+        // 50: Pure Trance Octave Anthem Stack
+        { "RAM-A 50", "Pure Trance Stack", "Uplifting Lead", "OctSaw", "Huge", "Epic",
+          0.86f, 0, 0.06f, 0.24f, 12, 0.86f, true, false, false, 0.05f, 0.05f,
+          0.54f, 0.46f, 0.90f, 0.22f,
+          0.88f, 0.20f, 0.42f, 0.26f, 0.84f, 0, true, true,
+          0.008f, 0.44f, 0.66f, 0.46f, 0.008f, 0.40f, 0.90f, 0.48f,
+          0.34f, 0, 1, 4,
+          true, 0.50f, 0.50f, 0.56f, true, 0.66f, 0.86f, 0.28f, 0.52f, 0.56f, 0.82f,
+          true, 0.26f, 0.34f, true, 0.70f, 0.64f, false, 0.0f, 0.20f,
           false, 0 }
     };
     return presets;

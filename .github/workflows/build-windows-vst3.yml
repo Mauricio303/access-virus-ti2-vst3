@@ -61,22 +61,20 @@ jobs:
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0.0
-          name: "Access Virus TI2 Clone v1.0.0 — Windows 10 x64 VST3 (Ableton Live 11)"
+          tag_name: v1.1.0
+          name: "Access Virus TI2 Clone v1.1.0 — 51 Presets Tech Trance & Uplifting (Windows 10 x64 VST3)"
           body: |
-            ## Access Virus TI2 Clone — VST3 Nativo Windows 10 (64-bit) para Ableton Live 11
+            ## Access Virus TI2 Clone v1.1.0 — VST3 Nativo Windows 10 (64-bit) para Ableton Live 11
 
-            ### Contenido del paquete (`AccessVirusTI2Clone-Windows-x64-VST3.zip`)
-            - `Access Virus TI2 Clone.vst3` — Plugin VST3 nativo de 64 bits para **Ableton Live 11** (Windows 10/11).
-            - `Access Virus TI2 Clone.exe` — Versión Standalone ejecutable sin DAW.
-            - `LEEME_INSTALACION.txt` — Guía paso a paso en español.
+            ### Novedades v1.1.0 — Banco expandido a 51 Presets Modernos (`RAM-A`)
+            - **+15 Presets Tech Trance modernos (`RAM-A 21` – `35`):** `Maddix Techno Saw`, `Atkinson Acid 142`, `Kearney Sub Drive`, `HardTech Stab`, `Indecent Screech`, `CyberPsy Lead 140`, `Bunker Acid Arp`, `Distorted Hoover`, `Warehouse Alarm`, `Offbeat Tech Bass`, `Dark Acid Pluck`, `Rave Chord Gate`, `Acid Reese Break`, `Laser Zap Lead`, `Nocturnal TechPad`.
+            - **+15 Presets Uplifting Trance modernos (`RAM-A 36` – `50`):** `Aly & Fila Saw`, `FSOE Euphoric Plk`, `Coldharbour Bass`, `Angelica Strings`, `Euphoria Arp 138`, `Ben Gold Supersaw`, `Sublime Piano Plk`, `Skyline Choir Pad`, `Gated Anthem Pad`, `Sunburst Acid Top`, `Luminosity Lead`, `Mid-Bass Saw 138`, `Celestial BellArp`, `Horizon Warm Pad`, `Pure Trance Stack`.
+            - **Menú LCD organizado por categorías:** Haz clic sobre la pantalla azul `VIRUS | TI` para navegar por **Tech Trance & Acid**, **Uplifting Trance Leads & Plucks**, **Trance & Tech Basslines** y **Arpeggiators, Gates & Pads**.
 
             ### Instalación rápida en Ableton Live 11 (Windows 10)
             1. Descarga y descomprime **`AccessVirusTI2Clone-Windows-x64-VST3.zip`**.
-            2. Copia la carpeta **`Access Virus TI2 Clone.vst3`** dentro de:
+            2. Copia (y reemplaza si ya tenías v1.0.0) **`Access Virus TI2 Clone.vst3`** en:
                `C:\Program Files\Common Files\VST3\`
-            3. Abre **Ableton Live 11** → **Opciones → Preferencias → Plug-ins** → activa **Usar carpeta de sistema VST3** y haz clic en **Volver a escanear**.
-            4. En el navegador de Ableton, ve a **Plug-ins → VST3 → Mauricio303 Audio → Access Virus TI2 Clone** y arrástralo a una pista MIDI.
-            5. Haz clic directamente sobre la **pantalla LCD azul** del sintetizador (o usa los botones `- VALUE +`) para elegir entre los **20 presets Trance & Tech Trance modernos**.
+            3. Abre **Ableton Live 11** → **Preferencias → Plug-ins → Volver a escanear**.
           files: AccessVirusTI2Clone-Windows-x64-VST3.zip
           make_latest: true
