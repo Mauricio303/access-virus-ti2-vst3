@@ -22,7 +22,7 @@ jobs:
 
       - name: Configure CMake (Visual Studio x64)
         run: |
-          cmake -B build -G "Visual Studio 17 2022" -A x64 -DJUCE_DIR="${{ github.workspace }}/JUCE"
+          cmake -B build -A x64 -DJUCE_DIR="${{ github.workspace }}/JUCE"
 
       - name: Build VST3 & Standalone (Release x64)
         run: |
