@@ -1075,6 +1075,7 @@ void VirusTI2AudioProcessorEditor::showLcdTemp(const juce::String& label, float 
 void VirusTI2AudioProcessorEditor::openPresetMenu()
 {
     juce::PopupMenu menu;
+    juce::PopupMenu kearneyMenu, alyFilaMenu, forbesMenu;
     juce::PopupMenu techMenu, upliftingMenu, bassMenu, arpPadMenu;
 
     const auto& presets = getVirusPresets();
@@ -1090,6 +1091,18 @@ void VirusTI2AudioProcessorEditor::openPresetMenu()
         {
             menu.addItem(i + 1, label, true, i == cur);
             menu.addSeparator();
+        }
+        else if (cat.containsIgnoreCase("Kearney"))
+        {
+            kearneyMenu.addItem(i + 1, label, true, i == cur);
+        }
+        else if (cat.containsIgnoreCase("Aly & Fila"))
+        {
+            alyFilaMenu.addItem(i + 1, label, true, i == cur);
+        }
+        else if (cat.containsIgnoreCase("Forbes"))
+        {
+            forbesMenu.addItem(i + 1, label, true, i == cur);
         }
         else if (cat.containsIgnoreCase("Bass"))
         {
@@ -1109,10 +1122,14 @@ void VirusTI2AudioProcessorEditor::openPresetMenu()
         }
     }
 
-    menu.addSubMenu("Tech Trance & Acid (" + juce::String(techMenu.getNumItems()) + ")", techMenu);
-    menu.addSubMenu("Uplifting Trance Leads & Plucks (" + juce::String(upliftingMenu.getNumItems()) + ")", upliftingMenu);
-    menu.addSubMenu("Trance & Tech Basslines (" + juce::String(bassMenu.getNumItems()) + ")", bassMenu);
-    menu.addSubMenu("Arpeggiators, Gates & Pads (" + juce::String(arpPadMenu.getNumItems()) + ")", arpPadMenu);
+    menu.addSubMenu("RAM-B: Bryan Kearney Tech Trance (" + juce::String(kearneyMenu.getNumItems()) + ")", kearneyMenu);
+    menu.addSubMenu("RAM-B: Aly & Fila Plucks & Leads (" + juce::String(alyFilaMenu.getNumItems()) + ")", alyFilaMenu);
+    menu.addSubMenu("RAM-B: David Forbes Complete Bank (" + juce::String(forbesMenu.getNumItems()) + ")", forbesMenu);
+    menu.addSeparator();
+    menu.addSubMenu("RAM-A: Tech Trance & Acid (" + juce::String(techMenu.getNumItems()) + ")", techMenu);
+    menu.addSubMenu("RAM-A: Uplifting Leads & Plucks (" + juce::String(upliftingMenu.getNumItems()) + ")", upliftingMenu);
+    menu.addSubMenu("RAM-A: Trance & Tech Basslines (" + juce::String(bassMenu.getNumItems()) + ")", bassMenu);
+    menu.addSubMenu("RAM-A: Arpeggiators, Gates & Pads (" + juce::String(arpPadMenu.getNumItems()) + ")", arpPadMenu);
 
     menu.showMenuAsync(juce::PopupMenu::Options().withTargetComponent(canvas.get()),
         [this](int chosen)
